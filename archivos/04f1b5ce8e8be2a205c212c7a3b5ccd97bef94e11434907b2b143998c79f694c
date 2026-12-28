@@ -1,0 +1,58 @@
+/**
+ * Lo que el juego tiene solo en el programa de PC: salir, pantalla completa, versión, aviso de parches y copia de la partida.
+ */
+{
+  const { programa } = window;
+  const CLAVE_PARTIDA = 'vado-niebla'; // la misma de js/estado.js
+
+  const creaBoton = (texto, clase, alPulsar) => {
+    const boton = document.createElement('button');
+    boton.type = 'button';
+    boton.className = clase;
+    boton.textContent = texto;
+    boton.onclick = alPulsar;
+    return boton;
+  };
+
+  /* Una línea al pie de la portada y de la pausa */
+  const pies = ['titulo', 'pausa'].map((pantalla) => {
+    const caja = document.querySelector(`#${pantalla} > div`);
+    caja.querySelector('.bot').append(
+      creaBoton('Pantalla completa (F11)', 'sec', programa.pantallaCompleta),
+      creaBoton('Salir del juego', 'sec', programa.salir),
+    );
+    const pie = document.createElement('div');
+    pie.className = 'pie-programa';
+    caja.append(pie);
+    return pie;
+  });
+
+  const TEXTO_POR_FASE = {
+    'al-dia': (version) => `Versión ${version}`,
+    bajando: (version, parche) => `Versión ${version}. Bajando la ${parche.version}…`,
+    listo: (_, parche) => `La versión ${parche.version} está lista: ${parche.novedades}`,
+    'programa-viejo': (version) => `Versión ${version}. Para seguir recibiendo parches, instala el programa nuevo.`,
+  };
+
+  async function pintaPies(parche) {
+    const texto = TEXTO_POR_FASE[parche.fase](await programa.version(), parche);
+    for (const pie of pies) {
+      pie.replaceChildren(texto);
+      if (parche.fase === 'listo') pie.append(creaBoton('Actualizar ahora', '', programa.aplicaParche));
+    }
+  }
+
+  /* Si un parche no llega hasta aquí, la próxima vez se abre la versión anterior */
+  const avisaSiArranca = setInterval(() => {
+    if (window.juego && !document.querySelector('#empezar').disabled) {
+      clearInterval(avisaSiArranca);
+      programa.arranqueCorrecto();
+    }
+  }, 200);
+
+  const partida = localStorage.getItem(CLAVE_PARTIDA);
+  if (partida) programa.copiaPartida(partida);
+
+  programa.alCambiarElParche(pintaPies);
+  programa.estadoDelParche().then(pintaPies);
+}

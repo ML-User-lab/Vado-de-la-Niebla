@@ -1,0 +1,25 @@
+{
+ "version": "0.1.0",
+ "programa": 1,
+ "novedades": "Primera versión para PC",
+ "archivos": {
+  "index.html": "2e558bcf45fba8bf40eca2028ceab2e4e7f440cf55982b131eb53b0d2e0f1392",
+  "letra-1.woff2": "d8bf25eb11d09b785172d8f207dfd53f36ec969aa54c34d34aacc0c807e42be7",
+  "letra-10.woff2": "c6b52ca044bbb665ca4bdf1e01ae437d63708423d11b80cfdb56a8b6fcf374ab",
+  "letra-11.woff2": "f29425b9160527f560ffb8ae87883f0522b57d46dc4436ffa8ade1765da9d990",
+  "letra-2.woff2": "624ea7e85a53f6bcb15f862179386546d3182ec8edde32c512662d31e1bfde18",
+  "letra-3.woff2": "5be63e946cc5048dfaa471658b3611d3f7672105ae3ef89c848752d602d27e94",
+  "letra-4.woff2": "dedb7e4dce28b07cdbebb5de4f5e31a0706c7595916c2eb195a08d097e9070d1",
+  "letra-5.woff2": "5c1cb227aa5a8f3ddfdb3164a3eb9092e7e041bd8d8ab8374f8dd6586d77545f",
+  "letra-6.woff2": "1a2f3006ecc704345bd35be43341c07b2bc33ff25955d70f47980cffb3099c48",
+  "letra-7.woff2": "aa653d8eb7cc3a19407931674daa336630167e3e69e53be1860c501b4e1acd45",
+  "letra-8.woff2": "0edde0f55307d85e84cfcd4800f4ad630b811f49dde579a02c442440b6fe1e8c",
+  "letra-9.woff2": "1466bcb413ef92a874dd2e8edf004b6ac5e2eb98d772e2c5ba6c15632aef6e92",
+  "programa.css": "d80177da5f5a577121a3fb882f8b42bb6aebf2ed6057157ce4cee75f4349f0e4",
+  "programa.js": "04f1b5ce8e8be2a205c212c7a3b5ccd97bef94e11434907b2b143998c79f694c",
+  "three-LICENSE.txt": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454",
+  "three.module.min.js": "08fd7545d13d2c7fb65ab691530a802dafefd638596501854f267d0fb13c39e7",
+  "tipografias.css": "0c8e45e7cfe0114b5ccee5e630b865f3ef5c9f180fd33c42e8a69c7872030471",
+  "version.json": "701d838178929148f2eb418c3c97c99636c033fc2efa6874d65299f6df4929d2"
+ }
+}
