@@ -1,9 +1,9 @@
 {
- "version": "0.1.1",
+ "version": "0.1.2",
  "programa": 1,
- "novedades": "Pasar la partida del navegador al juego instalado",
+ "novedades": "El juego queda solo para PC: se quitaron los controles táctiles y la opción de llevar o traer partida.",
  "archivos": {
-  "index.html": "deeb2816c05fcaa6bbeb81c208d57022cb89527f06e695fc6e60373147aa1a8b",
+  "index.html": "10d011681cd1a27e486b3ee9cad152bccb2a73a00805369c62996020001c2932",
   "letra-1.woff2": "d8bf25eb11d09b785172d8f207dfd53f36ec969aa54c34d34aacc0c807e42be7",
   "letra-10.woff2": "c6b52ca044bbb665ca4bdf1e01ae437d63708423d11b80cfdb56a8b6fcf374ab",
   "letra-11.woff2": "f29425b9160527f560ffb8ae87883f0522b57d46dc4436ffa8ade1765da9d990",
@@ -20,6 +20,6 @@
   "three-LICENSE.txt": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454",
   "three.module.min.js": "08fd7545d13d2c7fb65ab691530a802dafefd638596501854f267d0fb13c39e7",
   "tipografias.css": "0c8e45e7cfe0114b5ccee5e630b865f3ef5c9f180fd33c42e8a69c7872030471",
-  "version.json": "3c8ce73325fbe38cc34177c19f7d092d75f9027de1f3988eae17e3c19e30a0c0"
+  "version.json": "4d7c3d5d87b2666e501761957bc58980e971a258b43db01e12ea18d5bc7df55f"
  }
 }
