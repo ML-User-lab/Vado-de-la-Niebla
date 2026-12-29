@@ -1,9 +1,10 @@
 {
- "version": "0.1.4",
+ "version": "0.1.5",
  "programa": 1,
- "novedades": "Domina tu arma: gana rangos al usarla, elige una de dos escuelas, haz evolucionar tus técnicas y busca al maestro de cada arma. Las partidas anteriores pueden repartir sus puntos gratis una vez. El capataz Heng es algo más débil y las piezas épicas piden 3 de su material",
+ "novedades": "El juego va más fluido: sin tirones al cruzar el puente ni al repetir técnicas de espada, y menos trabajo para la tarjeta gráfica en todo el valle",
  "archivos": {
-  "index.html": "5aaa34d3cbe3670a6c6fe6fd7cd2c97cddc63938e1dcadc0ba5c25a101e76908",
+  "ayudante-de-sonidos.js": "fb83a344189f526144081d37cc7570d1a934f40761657a9b5630883183f0a67e",
+  "index.html": "4e59706d2a949d26235e5822c3af4cf9a7dbe1f4dcb4a7c18d0f34306d84892d",
   "letra-1.woff2": "d8bf25eb11d09b785172d8f207dfd53f36ec969aa54c34d34aacc0c807e42be7",
   "letra-10.woff2": "c6b52ca044bbb665ca4bdf1e01ae437d63708423d11b80cfdb56a8b6fcf374ab",
   "letra-11.woff2": "f29425b9160527f560ffb8ae87883f0522b57d46dc4436ffa8ade1765da9d990",
@@ -15,11 +16,11 @@
   "letra-7.woff2": "aa653d8eb7cc3a19407931674daa336630167e3e69e53be1860c501b4e1acd45",
   "letra-8.woff2": "0edde0f55307d85e84cfcd4800f4ad630b811f49dde579a02c442440b6fe1e8c",
   "letra-9.woff2": "1466bcb413ef92a874dd2e8edf004b6ac5e2eb98d772e2c5ba6c15632aef6e92",
-  "programa.css": "d80177da5f5a577121a3fb882f8b42bb6aebf2ed6057157ce4cee75f4349f0e4",
+  "programa.css": "1743a99600b3ef117ba96bda7f2f3ddaff0fbe96030c96be4dab1f600bfcc781",
   "programa.js": "04f1b5ce8e8be2a205c212c7a3b5ccd97bef94e11434907b2b143998c79f694c",
   "three-LICENSE.txt": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454",
   "three.module.min.js": "08fd7545d13d2c7fb65ab691530a802dafefd638596501854f267d0fb13c39e7",
   "tipografias.css": "0c8e45e7cfe0114b5ccee5e630b865f3ef5c9f180fd33c42e8a69c7872030471",
-  "version.json": "d75e9136af3aafc9868c1775e22d876c77ff3371278ac2f74ddd2f5794f4940e"
+  "version.json": "789eb91ca0ab77a822807b2de0fbdd66bb62f9d04ee2050e2f0b95416dc33a15"
  }
 }

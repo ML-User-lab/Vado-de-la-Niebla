@@ -1,0 +1,11 @@
+/* Pie de la portada y de la pausa en el programa de PC */
+.pie-programa {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  max-width: 560px; /* más ancho, el texto pisa el paisaje y no se lee */
+  margin-top: 14px;
+  font-size: 14px;
+  opacity: 0.85;
+}
