@@ -1,9 +1,9 @@
 {
- "version": "0.1.3",
+ "version": "0.1.4",
  "programa": 1,
- "novedades": "El Vado crece: Bambú Profundo, Arrozales en Escalera y Paso de las Barcas, con dos capítulos y rivales nuevos; las piezas épicas piden ahora sus materiales",
+ "novedades": "Domina tu arma: gana rangos al usarla, elige una de dos escuelas, haz evolucionar tus técnicas y busca al maestro de cada arma. Las partidas anteriores pueden repartir sus puntos gratis una vez. El capataz Heng es algo más débil y las piezas épicas piden 3 de su material",
  "archivos": {
-  "index.html": "bf850160e92e1d895574b34d885fbbde535be9ee74ede9c6fa804d233976ea06",
+  "index.html": "5aaa34d3cbe3670a6c6fe6fd7cd2c97cddc63938e1dcadc0ba5c25a101e76908",
   "letra-1.woff2": "d8bf25eb11d09b785172d8f207dfd53f36ec969aa54c34d34aacc0c807e42be7",
   "letra-10.woff2": "c6b52ca044bbb665ca4bdf1e01ae437d63708423d11b80cfdb56a8b6fcf374ab",
   "letra-11.woff2": "f29425b9160527f560ffb8ae87883f0522b57d46dc4436ffa8ade1765da9d990",
@@ -20,6 +20,6 @@
   "three-LICENSE.txt": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454",
   "three.module.min.js": "08fd7545d13d2c7fb65ab691530a802dafefd638596501854f267d0fb13c39e7",
   "tipografias.css": "0c8e45e7cfe0114b5ccee5e630b865f3ef5c9f180fd33c42e8a69c7872030471",
-  "version.json": "8e2031729369fa56c76d00e08397d7357e23e04490b4aff8e24301e34db7d84e"
+  "version.json": "d75e9136af3aafc9868c1775e22d876c77ff3371278ac2f74ddd2f5794f4940e"
  }
 }
