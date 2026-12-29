@@ -1,10 +1,10 @@
 {
- "version": "0.1.6",
+ "version": "0.1.7",
  "programa": 1,
- "novedades": "Corregido el bajón de fps al pasar junto a Bao Lin, por el puente y por los tres pilares: los personajes cercanos ya no se redibujan todos a la vez",
+ "novedades": "Tus decisiones cambian el valle: siete misiones terminan ahora en una elección que se queda para siempre, con lugares, vecinos y enemigos distintos. Si ya las habías terminado, busca el \"?\" sobre los vecinos y decide",
  "archivos": {
   "ayudante-de-sonidos.js": "fb83a344189f526144081d37cc7570d1a934f40761657a9b5630883183f0a67e",
-  "index.html": "9e6c897f6dc5f8169060b7b245d9758bb0d425e4e061a0180900ebb64609cc1b",
+  "index.html": "6fb005803f4edfb4414874bd64996aa252b162d8b95eaf11a8564e8081c04084",
   "letra-1.woff2": "d8bf25eb11d09b785172d8f207dfd53f36ec969aa54c34d34aacc0c807e42be7",
   "letra-10.woff2": "c6b52ca044bbb665ca4bdf1e01ae437d63708423d11b80cfdb56a8b6fcf374ab",
   "letra-11.woff2": "f29425b9160527f560ffb8ae87883f0522b57d46dc4436ffa8ade1765da9d990",
@@ -21,6 +21,6 @@
   "three-LICENSE.txt": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454",
   "three.module.min.js": "08fd7545d13d2c7fb65ab691530a802dafefd638596501854f267d0fb13c39e7",
   "tipografias.css": "0c8e45e7cfe0114b5ccee5e630b865f3ef5c9f180fd33c42e8a69c7872030471",
-  "version.json": "37d17d6224c6be68e45e37a7309a3e143b86583139e194143291e2ac3a0c33d7"
+  "version.json": "869096fb2c6202fb046fb7cd8d00e793b1936181ca632144184cd01b1c01e174"
  }
 }
