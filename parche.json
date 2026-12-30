@@ -1,10 +1,10 @@
 {
- "version": "0.1.8",
+ "version": "0.1.9",
  "programa": 1,
- "novedades": "La gente del valle recuerda lo que haces: gánate su confianza con tus decisiones y regalos, y te lo devolverán con sopa, té, mejores tratos o un viaje en barca. Nueva pestaña Reputación (I y luego 8)",
+ "novedades": "La Escuela de las Nieblas: las partidas nuevas empiezan de bebé y crecen en la escuela, de los 10 a los 16 años. Golpes con más impacto, que se ajustan en Pausa. Seda corregida junto al santuario y en los Arrozales. Tu partida empezada sigue donde estaba.",
  "archivos": {
   "ayudante-de-sonidos.js": "fb83a344189f526144081d37cc7570d1a934f40761657a9b5630883183f0a67e",
-  "index.html": "f34aa393df63d291c80873dd30345c56a00ab12e8c8d22073cbb3598b564143b",
+  "index.html": "0967106064e3c1a6495a9adbd7bd5c8ff5b732abf39eb2b0fc0de4becfec43b8",
   "letra-1.woff2": "d8bf25eb11d09b785172d8f207dfd53f36ec969aa54c34d34aacc0c807e42be7",
   "letra-10.woff2": "c6b52ca044bbb665ca4bdf1e01ae437d63708423d11b80cfdb56a8b6fcf374ab",
   "letra-11.woff2": "f29425b9160527f560ffb8ae87883f0522b57d46dc4436ffa8ade1765da9d990",
@@ -21,6 +21,6 @@
   "three-LICENSE.txt": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454",
   "three.module.min.js": "08fd7545d13d2c7fb65ab691530a802dafefd638596501854f267d0fb13c39e7",
   "tipografias.css": "0c8e45e7cfe0114b5ccee5e630b865f3ef5c9f180fd33c42e8a69c7872030471",
-  "version.json": "894390a70d0e5c9760d7f1401c3c04de17a1dbea4823e285223ad18246af9583"
+  "version.json": "a1d4fe1c6764f2a4bb4e2085bc1df8d87109d684cfdb4af26c2b21cb33e49528"
  }
 }
